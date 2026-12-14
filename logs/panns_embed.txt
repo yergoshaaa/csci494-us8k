@@ -1,0 +1,13 @@
+device: cuda
+Checkpoint path: ~/panns_data/Cnn14_mAP=0.431.pth
+GPU number: 1
+fold 1: (873, 2048) saved in 5 s
+fold 2: (888, 2048) saved in 3 s
+fold 3: (925, 2048) saved in 3 s
+fold 4: (990, 2048) saved in 4 s
+fold 5: (936, 2048) saved in 3 s
+fold 6: (823, 2048) saved in 3 s
+fold 7: (838, 2048) saved in 3 s
+fold 8: (806, 2048) saved in 3 s
+fold 9: (816, 2048) saved in 3 s
+fold 10: (837, 2048) saved in 4 s

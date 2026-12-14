@@ -1,0 +1,13 @@
+-rw-rw-r-- 1 user user 327428481 Nov 21 11:57 ~/panns_data/Cnn14_mAP=0.431.pth
+9aa69802bbf37fb986f71ec1483a196e  data/UrbanSound8K.tar.gz
+fold1
+fold10
+fold2
+fold3
+fold4
+fold5
+fold6
+fold7
+fold8
+fold9
+DOWNLOAD_DONE

@@ -1,0 +1,40 @@
+# Data, caches and run outputs live on Drive / the PC, never in git
+cache/
+cache_ast/
+results_smoke/
+data/
+# results/*.json ARE committed (small); checkpoints stay local
+results/**/*.tmp
+checkpoints/
+# figures/ and logs/ ARE committed (small; needed for the slides and the report)
+env/
+.venv/
+.downloads/
+.tmp/
+.pytest_cache/
+materials/
+experiments/
+
+# Large or binary artifacts
+*.npy
+*.npz
+*.wav
+*.tar.gz
+*.zip
+*.pt
+*.pth
+
+# Secrets
+.env
+*.token
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Local working notes
+notes/

@@ -1,0 +1,11 @@
+{
+  "study_complete": true,
+  "session_budget_reached": false,
+  "return_code": 0,
+  "last_study_status": {
+    "state": "complete",
+    "training_runs": 90,
+    "test_runs": 90,
+    "updated_at": "2026-11-18T08:59:51+00:00"
+  }
+}

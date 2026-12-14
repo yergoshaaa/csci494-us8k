@@ -1,0 +1,65 @@
+{
+  "source": "Log-mel cache built by src/build_cache.py",
+  "files": [
+    {
+      "path": "orig/fold1.npy"
+    },
+    {
+      "path": "orig/fold2.npy"
+    },
+    {
+      "path": "orig/fold3.npy"
+    },
+    {
+      "path": "orig/fold4.npy"
+    },
+    {
+      "path": "orig/fold5.npy"
+    },
+    {
+      "path": "orig/fold6.npy"
+    },
+    {
+      "path": "orig/fold7.npy"
+    },
+    {
+      "path": "orig/fold8.npy"
+    },
+    {
+      "path": "orig/fold9.npy"
+    },
+    {
+      "path": "orig/fold10.npy"
+    },
+    {
+      "path": "index/fold1.csv"
+    },
+    {
+      "path": "index/fold2.csv"
+    },
+    {
+      "path": "index/fold3.csv"
+    },
+    {
+      "path": "index/fold4.csv"
+    },
+    {
+      "path": "index/fold5.csv"
+    },
+    {
+      "path": "index/fold6.csv"
+    },
+    {
+      "path": "index/fold7.csv"
+    },
+    {
+      "path": "index/fold8.csv"
+    },
+    {
+      "path": "index/fold9.csv"
+    },
+    {
+      "path": "index/fold10.csv"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "dataset": "chrisfilo/urbansound8k/1",
+  "dataset_path": "/kaggle/input/datasets/chrisfilo/urbansound8k",
+  "metadata_path": "/kaggle/input/datasets/chrisfilo/urbansound8k/UrbanSound8K.csv",
+  "source_sha256": {
+    "src/svm_baseline.py": "34d5ea092d806e45829f79d42f499f0f17d6f9b194e2c442d73466758dda5d1c",
+    "src/audio.py": "64ce376ba4fee8b3773b964e7e0deb4e534ed20a3a64ae2a834a6a79e218fb31",
+    "src/build_cache.py": "b2c3865c5c15d57a26ed93244aade822484eaccd4c3b07095a4dcb92c2f15a52",
+    "src/folds.py": "659927dbdc64a1c58a10ebb9e5f703f92b17fe38bfa57a3cbd16c5d242a9c5b2",
+    "src/metrics.py": "c752bbf483fd8523f8ed483eebb6484210ef2383e106267d7d9801de60ff28b8",
+    "cnn-indexes.json": "8b4bd4845526256643133786dd339489f1ddd1c0a2f331cc0be706dbcac515bc"
+  },
+  "workers": 4,
+  "python": "3.13.18",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "packages": {
+    "librosa": "0.11.0",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3",
+    "soundfile": "0.14.0",
+    "soxr": "1.1.0",
+    "threadpoolctl": "3.7.0"
+  },
+  "device": "cpu"
+}

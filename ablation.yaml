@@ -1,0 +1,22 @@
+# One factor at a time; baseline is shared by all four comparisons.
+condition: A
+epochs: 100
+batch_size: 64
+seed_base: 1000
+optimizer: adam
+sample_rate: 22050
+duration_s: 4
+n_mels: 64
+n_fft: 1024
+hop_length: 512
+input_shape: [64, 173]
+configurations:
+  baseline:   {factor: baseline, channels: [16, 32, 64, 128], dropout: 0.0, lr: 0.001}
+  depth3:     {factor: depth, channels: [16, 32, 64], dropout: 0.0, lr: 0.001}
+  depth5:     {factor: depth, channels: [16, 32, 64, 128, 256], dropout: 0.0, lr: 0.001}
+  widthHalf:  {factor: width, channels: [8, 16, 32, 64], dropout: 0.0, lr: 0.001}
+  widthDouble: {factor: width, channels: [32, 64, 128, 256], dropout: 0.0, lr: 0.001}
+  dropout02:  {factor: dropout, channels: [16, 32, 64, 128], dropout: 0.2, lr: 0.001}
+  dropout05:  {factor: dropout, channels: [16, 32, 64, 128], dropout: 0.5, lr: 0.001}
+  lr0001:    {factor: learning_rate, channels: [16, 32, 64, 128], dropout: 0.0, lr: 0.0001}
+  lr01:      {factor: learning_rate, channels: [16, 32, 64, 128], dropout: 0.0, lr: 0.01}

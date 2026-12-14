@@ -1,0 +1,2 @@
+# Preserve the raw JSON bytes referenced by frozen selection and test hashes.
+results/cnnStudyKaggle/**/*.json text eol=lf

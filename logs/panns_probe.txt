@@ -1,0 +1,11 @@
+PANNs fold 1: C=0.01, val macro-F1 0.8397, TEST macro-F1 0.8411, accuracy 0.8282
+PANNs fold 2: C=0.01, val macro-F1 0.8145, TEST macro-F1 0.8152, accuracy 0.8131
+PANNs fold 3: C=0.1, val macro-F1 0.7866, TEST macro-F1 0.7918, accuracy 0.7859
+PANNs fold 4: C=0.01, val macro-F1 0.8669, TEST macro-F1 0.7802, accuracy 0.7899
+PANNs fold 5: C=0.01, val macro-F1 0.7591, TEST macro-F1 0.8537, accuracy 0.8440
+PANNs fold 6: C=0.01, val macro-F1 0.8044, TEST macro-F1 0.7689, accuracy 0.7643
+PANNs fold 7: C=0.01, val macro-F1 0.8552, TEST macro-F1 0.8347, accuracy 0.8401
+PANNs fold 8: C=0.01, val macro-F1 0.8499, TEST macro-F1 0.8572, accuracy 0.8462
+PANNs fold 9: C=0.01, val macro-F1 0.8600, TEST macro-F1 0.8583, accuracy 0.8444
+PANNs fold 10: C=0.01, val macro-F1 0.8515, TEST macro-F1 0.8554, accuracy 0.8530
+PANNs over 10 folds: macro-F1 0.826 ± 0.034, accuracy 0.821 ± 0.031

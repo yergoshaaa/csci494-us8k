@@ -1,0 +1,24 @@
+# Frozen experiment settings.
+# Front end (must match src/audio.py and the log-mel cache)
+sample_rate: 22050
+duration_s: 4
+n_mels: 64
+n_fft: 1024
+hop_length: 512
+input_shape: [64, 173]
+
+# Training (identical in every condition: core, pitch, stretch, pitchStretch, mix*)
+batch_size: 64
+optimizer: adam
+lr: 0.001
+epochs: 100           # frozen 2026-11-11 from the pilot (condition core, test fold 1)
+pilot_epochs: 100
+swap_prob: 0.5        # probability that a training clip is replaced by one cached variant
+seed_base: 1000       # seed for a run = seed_base + test_fold
+
+# Where things live, relative to the repository root
+paths:
+  cache: cache
+  results: results
+  checkpoints: checkpoints
+  figures: figures

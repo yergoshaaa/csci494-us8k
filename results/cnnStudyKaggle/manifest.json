@@ -1,0 +1,247 @@
+{
+ "schema_version": 1,
+ "study": {
+  "condition": "A",
+  "epochs": 100,
+  "batch_size": 64,
+  "seed_base": 1000,
+  "optimizer": "adam",
+  "sample_rate": 22050,
+  "duration_s": 4,
+  "n_mels": 64,
+  "n_fft": 1024,
+  "hop_length": 512,
+  "input_shape": [
+   64,
+   173
+  ],
+  "configurations": {
+   "baseline": {
+    "factor": "baseline",
+    "channels": [
+     16,
+     32,
+     64,
+     128
+    ],
+    "dropout": 0.0,
+    "lr": 0.001
+   },
+   "depth3": {
+    "factor": "depth",
+    "channels": [
+     16,
+     32,
+     64
+    ],
+    "dropout": 0.0,
+    "lr": 0.001
+   },
+   "depth5": {
+    "factor": "depth",
+    "channels": [
+     16,
+     32,
+     64,
+     128,
+     256
+    ],
+    "dropout": 0.0,
+    "lr": 0.001
+   },
+   "widthHalf": {
+    "factor": "width",
+    "channels": [
+     8,
+     16,
+     32,
+     64
+    ],
+    "dropout": 0.0,
+    "lr": 0.001
+   },
+   "widthDouble": {
+    "factor": "width",
+    "channels": [
+     32,
+     64,
+     128,
+     256
+    ],
+    "dropout": 0.0,
+    "lr": 0.001
+   },
+   "dropout02": {
+    "factor": "dropout",
+    "channels": [
+     16,
+     32,
+     64,
+     128
+    ],
+    "dropout": 0.2,
+    "lr": 0.001
+   },
+   "dropout05": {
+    "factor": "dropout",
+    "channels": [
+     16,
+     32,
+     64,
+     128
+    ],
+    "dropout": 0.5,
+    "lr": 0.001
+   },
+   "lr0001": {
+    "factor": "learning_rate",
+    "channels": [
+     16,
+     32,
+     64,
+     128
+    ],
+    "dropout": 0.0,
+    "lr": 0.0001
+   },
+   "lr01": {
+    "factor": "learning_rate",
+    "channels": [
+     16,
+     32,
+     64,
+     128
+    ],
+    "dropout": 0.0,
+    "lr": 0.01
+   }
+  }
+ },
+ "source_sha256": {
+  "src/ablation.py": "b1365f102aeb349880199fe2f0f323f769e678346d16793bbf761c745f541860",
+  "src/ablation_report.py": "e08ff98b88b742eca8f12132142cec247bd2b5339b37d20b1e1e5adabf7222d5",
+  "src/model.py": "b568b1dd7bef69ea2acee0e6db5a21f6b42cc44673552d8cbd210d5cd4caf630",
+  "src/data.py": "876812226fa8f56dc4808073cac0031d398685803652881c3cb92b883237855d",
+  "src/folds.py": "659927dbdc64a1c58a10ebb9e5f703f92b17fe38bfa57a3cbd16c5d242a9c5b2",
+  "src/metrics.py": "c752bbf483fd8523f8ed483eebb6484210ef2383e106267d7d9801de60ff28b8",
+  "src/train.py": "906657ef48e230767fe865e2585a85ae74cdc9cce39c241a9dbc9e0a22d539b5",
+  "src/audio.py": "64ce376ba4fee8b3773b964e7e0deb4e534ed20a3a64ae2a834a6a79e218fb31",
+  "requirements-lock.txt": "c29ea02a091bb57bdb365979f86025645d376b008ce8a39e810e7363da7eed44"
+ },
+ "cache_files": {
+  "reference/urbansound8k_index_1.0.json": {
+   "sha256": "eb1773e82eb574fb4bf839e6ddae1c40025045bf14598791d2ead16e51350c23",
+   "bytes": 1197559
+  },
+  "orig/fold1.npy": {
+   "sha256": "5a38710b976bf873b134a4b5515c3273dc249f29a3a3034d7e16cc2ccac6231d",
+   "bytes": 19331840
+  },
+  "index/fold1.csv": {
+   "sha256": "a6bf4f819ca534c261eaec361b331544ab7d9339f6c323c5bdb82849690fa55e",
+   "bytes": 24304
+  },
+  "orig/fold2.npy": {
+   "sha256": "8287bf8191ce04200ff769becd576aca4851c16c360c0385c07f4e44325de099",
+   "bytes": 19664000
+  },
+  "index/fold2.csv": {
+   "sha256": "dbae7fd8ef092d2623c5fd2e2238607e4c7f17ba4361234f48b0417dbfb68466",
+   "bytes": 24647
+  },
+  "orig/fold3.npy": {
+   "sha256": "e9f4071ae81b7e4fe25cec44fac20fa8158acb88d969aa4528428b40f80ea71a",
+   "bytes": 20483328
+  },
+  "index/fold3.csv": {
+   "sha256": "1dfffc7994bdad8b0be8cad652640a4f295bbed2c36b784055de88845a0bdc4e",
+   "bytes": 25341
+  },
+  "orig/fold4.npy": {
+   "sha256": "ba6901d7bc2857d5e9586656cfc87a77445228be87e529bc6bd33e58bbab215e",
+   "bytes": 21922688
+  },
+  "index/fold4.csv": {
+   "sha256": "21355cd2dcdc387348f9156803035834028c086a3ac0d6551d9dc7f3c916be10",
+   "bytes": 27253
+  },
+  "orig/fold5.npy": {
+   "sha256": "e74ea40258ee134c991efdef5dbe0983f12d8563a8db0869210288a5ea239c88",
+   "bytes": 20726912
+  },
+  "index/fold5.csv": {
+   "sha256": "5c879d8ae056359e731f1e5c60a1e9563ae38e0c1f8345d9b006821aa976e2d2",
+   "bytes": 25930
+  },
+  "orig/fold6.npy": {
+   "sha256": "07c24c60c7bb78a41f6db4cde846d0279b2d18d2ce730947e6453ffb6d8101d9",
+   "bytes": 18224640
+  },
+  "index/fold6.csv": {
+   "sha256": "fc0f529b8e25504ac532a50b04ec7da96d28863cd9d3d85c47a4bffab2c7d2c3",
+   "bytes": 22653
+  },
+  "orig/fold7.npy": {
+   "sha256": "05a51a9c78d93be42803123424cca56313587bd71ad4aa3f83d37bf16171c805",
+   "bytes": 18556800
+  },
+  "index/fold7.csv": {
+   "sha256": "5ac4161cfa4e8298c047b56bc1e481c2b10edb888effd000ba69b9f59a24107e",
+   "bytes": 23222
+  },
+  "orig/fold8.npy": {
+   "sha256": "6ced674bbf8f10b4c3e6944b38d24c3e952e6dcb7553e6ade63cb6f7f33dfcb4",
+   "bytes": 17848192
+  },
+  "index/fold8.csv": {
+   "sha256": "5ba4d384f8ffcbb4189d14bad6cf49832b19207723143d8d9d9746111ca41382",
+   "bytes": 22264
+  },
+  "orig/fold9.npy": {
+   "sha256": "c9cb7841889220326288548c5dedcc0f5cd7f1ea1791a1c96813ca6397993e88",
+   "bytes": 18069632
+  },
+  "index/fold9.csv": {
+   "sha256": "71517fca51cad4927ebeab8938330f23a99f03356428b6fdca9d107e8b3d371e",
+   "bytes": 22576
+  },
+  "orig/fold10.npy": {
+   "sha256": "efff88431411798065e7d4efc54c894fb95b10a141894ae86ca627d5a2b54bf9",
+   "bytes": 18534656
+  },
+  "index/fold10.csv": {
+   "sha256": "685ce3ad0c00d6aeddac559f0acf92c0624634de7d9690a32c2b7b6e0c315830",
+   "bytes": 23212
+  }
+ },
+ "environment": {
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "processor": "x86_64",
+  "logical_cpus": 4,
+  "python": "3.13.16",
+  "packages": {
+   "torch": "2.11.0+cu130",
+   "numpy": "2.1.3",
+   "pandas": "2.3.3",
+   "scikit-learn": "1.6.1",
+   "PyYAML": "6.0.3",
+   "matplotlib": "3.10.0"
+  },
+  "device": "cuda",
+  "threads": 2,
+  "interop_threads": 1,
+  "gpu": "Tesla T4",
+  "cuda": "13.0",
+  "precision": "float32",
+  "memory_format": "channels_last",
+  "train_metrics": "full original training set in eval mode each epoch",
+  "eval_batch_size": 64,
+  "num_workers": 0
+ },
+ "experiment_id": "881a8448f29aa90c76c99d95a13ca90dc847a89512d938e8ee97413ed6bda856",
+ "created_at": "2026-11-17T18:43:01+00:00",
+ "git_commit": "unknown",
+ "git_dirty": true,
+ "note": "Uncommitted source is identified by SHA-256 and copied into source/."
+}

@@ -1,0 +1,15 @@
+{
+  "experiment_id": "881a8448f29aa90c76c99d95a13ca90dc847a89512d938e8ee97413ed6bda856",
+  "complete_training_runs": 90,
+  "test_evaluations": 90,
+  "verified_epochs": 9000,
+  "source_hashes_verified": 9,
+  "validation_hashes_verified": 90,
+  "checkpoint_hashes_verified": 90,
+  "confusion_matrices_recomputed": 90,
+  "comparison_rows_recomputed": 9,
+  "paired_fold_differences_recomputed": 80,
+  "selection_precedes_test": true,
+  "selected_config": "widthDouble",
+  "training_hours": 11.598701490279463
+}

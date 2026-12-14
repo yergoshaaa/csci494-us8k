@@ -1,0 +1,32 @@
+pitch - core, largest confusion changes (percentage points of true class):
+  air_conditioner -> street_music: -7.0
+  air_conditioner -> engine_idling: +6.9
+  engine_idling -> jackhammer: -4.5
+stretch - core, largest confusion changes (percentage points of true class):
+  drilling -> jackhammer: +6.0
+  air_conditioner -> engine_idling: +4.8
+  air_conditioner -> drilling: +4.0
+pitchStretch - core, largest confusion changes (percentage points of true class):
+  air_conditioner -> street_music: -8.8
+  jackhammer -> drilling: -4.8
+  jackhammer -> siren: +4.4
+coreBCE - core, largest confusion changes (percentage points of true class):
+  engine_idling -> jackhammer: -6.2
+  air_conditioner -> street_music: -6.2
+  jackhammer -> engine_idling: -4.4
+mix2 - core, largest confusion changes (percentage points of true class):
+  engine_idling -> jackhammer: -7.5
+  air_conditioner -> engine_idling: +6.5
+  jackhammer -> siren: +6.1
+mix2Aug - core, largest confusion changes (percentage points of true class):
+  air_conditioner -> engine_idling: +7.1
+  air_conditioner -> street_music: -6.7
+  jackhammer -> drilling: -4.8
+mix3 - core, largest confusion changes (percentage points of true class):
+  engine_idling -> jackhammer: -6.4
+  drilling -> air_conditioner: -5.3
+  drilling -> jackhammer: -4.6
+mix2Gaussian - core, largest confusion changes (percentage points of true class):
+  air_conditioner -> street_music: -9.2
+  engine_idling -> air_conditioner: +8.3
+  jackhammer -> drilling: +4.7

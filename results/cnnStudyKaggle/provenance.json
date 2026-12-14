@@ -1,0 +1,12 @@
+{
+  "downloaded_at_utc": "2026-11-18T10:17:52.465800+00:00",
+  "archive": ".downloads/kaggle-v4-study.zip",
+  "archive_bytes": 232649808,
+  "archive_sha256": "30f32b4ae9ad3639aed9c078d5ec34d238a5d8422f9ae422338ad910aad5e573",
+  "previous_version": 370767591,
+  "completed_training_runs": 90,
+  "test_evaluations": 90,
+  "finished_at_utc": "2026-11-18T08:59:51+00:00",
+  "published_subset": "All validation histories, test metrics, manifest, frozen selection, audit and report; checkpoints and data remain local.",
+  "presentation_change": "The cost figure labels are spaced using scripts/plot_study_cost.py; all measurements are unchanged."
+}

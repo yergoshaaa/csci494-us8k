@@ -1,0 +1,40 @@
+Loading weights:   0%|          | 0/203 [00:00<?, ?it/s]Loading weights: 100%|██████████| 203/203 [00:00<00:00, 2318.32it/s]
+AST fold 2: train folds [1, 4, 5, 6, 7, 8, 9, 10], val fold 3, 6919 train clips, 925 val clips, 5 epochs, 433 steps/epoch, batch 16, 85.6M params, cuda fp16
+  epoch 1/5  loss 0.4767  val macro-F1 0.7520  val acc 0.7232  (best 0.7520 @ 1)  158 s
+  epoch 2/5  loss 0.1981  val macro-F1 0.7650  val acc 0.7405  (best 0.7650 @ 2)  159 s
+  epoch 3/5  loss 0.0786  val macro-F1 0.7309  val acc 0.7135  (best 0.7650 @ 2)  157 s
+  epoch 4/5  loss 0.0300  val macro-F1 0.7603  val acc 0.7362  (best 0.7650 @ 2)  156 s
+  epoch 5/5  loss 0.0182  val macro-F1 0.7539  val acc 0.7340  (best 0.7650 @ 2)  155 s
+AST fold 2: TEST macro-F1 0.8503, accuracy 0.8300 (best val epoch 2), 13.3 min -> /kaggle/working/results/AST/fold2.json
+Loading weights:   0%|          | 0/203 [00:00<?, ?it/s]Loading weights: 100%|██████████| 203/203 [00:00<00:00, 2393.33it/s]
+AST fold 4: train folds [1, 2, 3, 6, 7, 8, 9, 10], val fold 5, 6806 train clips, 936 val clips, 5 epochs, 426 steps/epoch, batch 16, 85.6M params, cuda fp16
+  epoch 1/5  loss 0.4759  val macro-F1 0.8893  val acc 0.8835  (best 0.8893 @ 1)  161 s
+  epoch 2/5  loss 0.2038  val macro-F1 0.9164  val acc 0.9135  (best 0.9164 @ 2)  158 s
+  epoch 3/5  loss 0.1008  val macro-F1 0.8466  val acc 0.8419  (best 0.9164 @ 2)  154 s
+  epoch 4/5  loss 0.0337  val macro-F1 0.8802  val acc 0.8761  (best 0.9164 @ 2)  153 s
+  epoch 5/5  loss 0.0209  val macro-F1 0.9109  val acc 0.9081  (best 0.9164 @ 2)  153 s
+AST fold 4: TEST macro-F1 0.8392, accuracy 0.8515 (best val epoch 2), 13.1 min -> /kaggle/working/results/AST/fold4.json
+Loading weights:   0%|          | 0/203 [00:00<?, ?it/s]Loading weights: 100%|██████████| 203/203 [00:00<00:00, 2609.43it/s]
+AST fold 6: train folds [1, 2, 3, 4, 5, 8, 9, 10], val fold 7, 7071 train clips, 838 val clips, 5 epochs, 442 steps/epoch, batch 16, 85.6M params, cuda fp16
+  epoch 1/5  loss 0.4959  val macro-F1 0.8962  val acc 0.8938  (best 0.8962 @ 1)  166 s
+  epoch 2/5  loss 0.2028  val macro-F1 0.8780  val acc 0.8783  (best 0.8962 @ 1)  162 s
+  epoch 3/5  loss 0.0851  val macro-F1 0.8523  val acc 0.8544  (best 0.8962 @ 1)  160 s
+  epoch 4/5  loss 0.0329  val macro-F1 0.8808  val acc 0.8735  (best 0.8962 @ 1)  159 s
+  epoch 5/5  loss 0.0133  val macro-F1 0.8947  val acc 0.8938  (best 0.8962 @ 1)  158 s
+AST fold 6: TEST macro-F1 0.8685, accuracy 0.8627 (best val epoch 1), 13.5 min -> /kaggle/working/results/AST/fold6.json
+Loading weights:   0%|          | 0/203 [00:00<?, ?it/s]Loading weights: 100%|██████████| 203/203 [00:00<00:00, 2431.64it/s]
+AST fold 8: train folds [1, 2, 3, 4, 5, 6, 7, 10], val fold 9, 7110 train clips, 816 val clips, 5 epochs, 445 steps/epoch, batch 16, 85.6M params, cuda fp16
+  epoch 1/5  loss 0.4968  val macro-F1 0.8713  val acc 0.8554  (best 0.8713 @ 1)  167 s
+  epoch 2/5  loss 0.1931  val macro-F1 0.8800  val acc 0.8713  (best 0.8800 @ 2)  163 s
+  epoch 3/5  loss 0.0899  val macro-F1 0.8843  val acc 0.8738  (best 0.8843 @ 3)  161 s
+  epoch 4/5  loss 0.0303  val macro-F1 0.9074  val acc 0.8946  (best 0.9074 @ 4)  159 s
+  epoch 5/5  loss 0.0153  val macro-F1 0.8925  val acc 0.8811  (best 0.9074 @ 4)  159 s
+AST fold 8: TEST macro-F1 0.8060, accuracy 0.7891 (best val epoch 4), 13.6 min -> /kaggle/working/results/AST/fold8.json
+Loading weights:   0%|          | 0/203 [00:00<?, ?it/s]Loading weights: 100%|██████████| 203/203 [00:00<00:00, 2316.71it/s]
+AST fold 10: train folds [2, 3, 4, 5, 6, 7, 8, 9], val fold 1, 7022 train clips, 873 val clips, 5 epochs, 439 steps/epoch, batch 16, 85.6M params, cuda fp16
+  epoch 1/5  loss 0.5103  val macro-F1 0.8748  val acc 0.8534  (best 0.8748 @ 1)  165 s
+  epoch 2/5  loss 0.1900  val macro-F1 0.8480  val acc 0.8305  (best 0.8748 @ 1)  161 s
+  epoch 3/5  loss 0.0880  val macro-F1 0.8380  val acc 0.8236  (best 0.8748 @ 1)  160 s
+  epoch 4/5  loss 0.0288  val macro-F1 0.8526  val acc 0.8328  (best 0.8748 @ 1)  157 s
+  epoch 5/5  loss 0.0126  val macro-F1 0.8452  val acc 0.8282  (best 0.8748 @ 1)  157 s
+AST fold 10: TEST macro-F1 0.8616, accuracy 0.8530 (best val epoch 1), 13.4 min -> /kaggle/working/results/AST/fold10.json
